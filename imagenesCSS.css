@@ -1,0 +1,14 @@
+body{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    background-color: saddlebrown;
+}
+img{
+    display: grid;
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 5px;
+    margin: 10px;
+    width: 200px;
+    height: 100px;
+}

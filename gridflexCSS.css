@@ -1,0 +1,49 @@
+body{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+nav{
+    display:flex;
+    background-color: beige;
+    color: black;
+    padding: 1px;
+    justify-content: space-around;
+}
+.item-nav{
+    display: flex;
+    flex: 1;
+    background-color: blueviolet;
+    color: #fff;
+    border: 3px solid black;
+    border-radius: 8px;
+    margin: 4px;
+}
+header main, footer{
+    border: 2px solid black;
+    background-color: blueviolet;
+    padding: 5px;
+    border-radius: 8px;
+
+}
+main{
+    display: flex;
+    height: 400px;
+    background-color: black;
+
+}
+.article-item{
+    flex: 3;
+    background-color: rosybrown;
+    border: 3px;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 5px;
+}
+aside{
+    flex: 1;
+    background-color: chartreuse;
+    border: #fff;
+    border-radius: 8px;
+    margin: 5px;
+    padding: 20px;
+}
